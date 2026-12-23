@@ -41,7 +41,7 @@ presubmits:
         arch: "ARM64"
       containers:
       - name: build-container
-        image: public.ecr.aws/eks-distro-build-tooling/builder-base:standard-ce9299c7b5631a8e3d611cfc81831dd52f7dc7b9.2023
+        image: public.ecr.aws/eks-distro-build-tooling/builder-base:standard-9701f5f6af0d0e01d84b35c8717e01d7f11bc04f.2023
         command:
         - bash
         - -c
